@@ -1,0 +1,36 @@
+{
+  "rates": [
+    0.001,
+    0.0003
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 20,
+  "batch_size": 128,
+  "optimizer": "Adam",
+  "weight_decay": 0.0001,
+  "temperature": 0.2,
+  "scale_sd": 0.05,
+  "noise_sd": 0.02,
+  "probe_C": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selection": "balanced_accuracy",
+  "device": "cpu",
+  "signal_names": [
+    "body_acc_x",
+    "body_acc_y",
+    "body_acc_z",
+    "body_gyro_x",
+    "body_gyro_y",
+    "body_gyro_z",
+    "total_acc_x",
+    "total_acc_y",
+    "total_acc_z"
+  ]
+}

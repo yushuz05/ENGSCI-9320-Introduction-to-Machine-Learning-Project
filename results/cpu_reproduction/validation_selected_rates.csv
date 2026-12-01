@@ -1,0 +1,4 @@
+model,rate
+Self-supervised CNN + LR,0.0003
+Supervised CNN,0.001
+Supervised CNN + LR,0.0003
