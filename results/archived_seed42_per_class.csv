@@ -1,0 +1,7 @@
+activity,support,precision,recall,f1
+Walking,338,0.98,0.99,0.99
+Walking upstairs,276,0.98,0.97,0.98
+Walking downstairs,242,0.99,0.99,0.99
+Sitting,293,0.87,0.94,0.91
+Standing,321,0.96,0.89,0.92
+Lying down,331,1.0,0.98,0.99

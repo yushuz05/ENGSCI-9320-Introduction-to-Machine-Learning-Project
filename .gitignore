@@ -1,0 +1,11 @@
+.DS_Store
+.Rhistory
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+har_comparison/
+har_results/
+har_results_lr0003/
+UCI HAR Dataset/
+*.zip
+/data/*.part
