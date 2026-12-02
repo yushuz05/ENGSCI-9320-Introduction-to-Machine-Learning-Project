@@ -59,4 +59,5 @@ Each learning-curve figure shows all three seeds. Each confusion matrix shows th
 
 The UCI Human Activity Recognition Using Smartphones dataset is distributed under CC BY 4.0. For a local copy, run `python data/download.py` from the repository root. The [requirements file](requirements.txt) lists reference package versions for local use. [Dataset citation and license](https://doi.org/10.24432/C54S4K).
 
-ChatGPT/Codex assisted with consolidating the two original experiments, calculating comparison tables and figures, and preparing the repository and README.
+## AI Disclosure
+I used ChatGPT to help me brainstorm possible project topics. After that, it assisted with code writing and preparing the repository and README.
